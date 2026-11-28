@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "id": "adventure-new-level-f6f592eea5",
+  "name": "New Level",
+  "mode": "Adventure",
+  "difficulty": "Easy",
+  "width": 5,
+  "height": 5,
+  "startPosition": {
+    "x": 2,
+    "y": 3
+  },
+  "holePosition": {
+    "x": 3,
+    "y": 3
+  },
+  "levelPar": 5,
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "type": "Standard",
+      "power": 4
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "type": "Standard",
+      "power": 5
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "type": "Standard",
+      "power": 2
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "type": "Standard",
+      "power": 2
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "type": "Standard",
+      "power": 4
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "type": "Standard",
+      "power": 4
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "type": "Standard",
+      "power": 1
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "type": "Standard",
+      "power": 1
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "type": "Standard",
+      "power": 3
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "type": "Standard",
+      "power": 5
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "type": "Standard",
+      "power": 2
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "type": "Standard",
+      "power": 1
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "type": "Standard",
+      "power": 4
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "type": "Standard",
+      "power": 2
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "type": "Standard",
+      "power": 4
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "type": "Standard",
+      "power": 3
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "type": "Standard",
+      "power": 2
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "type": "Start",
+      "power": 3
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "type": "Hole",
+      "power": 0
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "type": "Standard",
+      "power": 4
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "type": "Standard",
+      "power": 5
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "type": "Standard",
+      "power": 2
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "type": "Standard",
+      "power": 4
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "type": "Standard",
+      "power": 2
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "type": "Standard",
+      "power": 1
+    }
+  ],
+  "metadata": {
+    "author": "",
+    "tags": [],
+    "notes": "",
+    "createdAt": "2026-11-28T03:00:55.557Z",
+    "updatedAt": "2026-11-28T03:01:36.952Z"
+  }
+}
